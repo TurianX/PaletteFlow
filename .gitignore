@@ -1,0 +1,26 @@
+# Dependency folders (ตัวหนักสุด ห้ามเอาขึ้นเด็ดขาด)
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment variables (ข้อมูลความลับ เช่น API Key)
+.env
+.env.local
+Backend/.env
+
+# Build outputs
+Frontend/.next/
+Frontend/out/
+
+# Environment Variables (Security)
+.env
+Backend/.env
+Frontend/.env.local
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Debug logs
+npm-debug.log*
+yarn-error.log*
